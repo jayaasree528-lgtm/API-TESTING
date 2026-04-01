@@ -1,0 +1,81 @@
+Explain about API and its various status code
+API (Application Programming Interface) is a way for two software systems to communicate with each other.
+It acts like a messenger that takes your request, sends it to a system, and brings back the response.
+Example
+You open a weather app
+It sends a request to a server via API
+Server sends back weather data
+App displays it
+How API Works
+Client sends request
+Server processes it
+Server sends response
+Response includes:
+Data
+Status code
+API Status Codes
+Status codes tell whether the request was successful or failed.
+They are grouped into 5 categories:
+1xx – Informational
+Request received, processing continues
+Example:
+100 Continue
+2xx – Success (Most important)
+Request successful
+200 OK → Request successful
+201 Created → New resource created
+204 No Content → Success but no data returned
+3xx – Redirection
+Client needs to take additional action
+301 Moved Permanently
+302 Found (Temporary redirect)
+4xx – Client Errors
+Problem from user/request side
+400 Bad Request → Invalid input
+401 Unauthorized → Authentication required
+403 Forbidden → Access denied
+404 Not Found → Resource not found
+Example: Wrong URL → 404
+5xx – Server Errors
+Problem from server side
+500 Internal Server Error → Server crashed
+502 Bad Gateway
+503 Service Unavailable → Server down
+
+Explain about GET,POST,PUT,PATCH,AND DELET request
+1. GET (Read Data)
+Used to retrieve data from the server
+Does NOT modify anything
+Example:
+Get user details
+View products list
+Key Points:
+Safe (no changes)
+Can be cached
+Parameters sent in URL
+2. POST (Create Data)
+Used to send data and create a new resource
+Example:
+Register a new user
+Add a new product
+Key Points:
+Creates new data
+Data sent in request body
+Not idempotent (multiple calls create multiple records)
+3. PUT (Update Entire Data)
+Used to update/replace the whole resource
+Key Points:
+Replaces entire data
+Idempotent (same result even if called multiple times)
+4. PATCH
+Used to update only specific fields
+Example:
+Update only email or phone number
+PATCH
+Key Points:
+Updates partial data
+More efficient than PUT
+5. DELETE (Remove Data)
+Used to delete a resource
+Example:
+Delete user account
